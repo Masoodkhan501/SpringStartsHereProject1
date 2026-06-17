@@ -5,4 +5,5 @@ public class Animal {
 	private Integer age;
 	private AnimalSpecies species_details;
 	
+	
 }
